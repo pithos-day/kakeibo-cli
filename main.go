@@ -426,7 +426,7 @@ func buildDateQuery(input string) (string, []any) {
 		// MM
 		return "REPLACE(date, '-', '') LIKE ?", []any{today[:4] + input + "%"}
 	case 1:
-		switch {
+		switch input {
 		case "t":
 			return "REPLACE(date, '-', '') = ?", []any{today}
 		case "y":
