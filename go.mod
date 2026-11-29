@@ -1,4 +1,4 @@
-module codeberg.org/pithos/kakeibo-cli
+module github.com/pithos-day/kakeibo-cli
 
 go 1.26.1
 
